@@ -1,0 +1,90 @@
+{
+  "game": {
+    "name": "Anime Astral Simulator",
+    "fullName": "[CURSED] Anime Astral Simulator",
+    "robloxId": "",
+    "developer": "Unknown",
+    "genre": "Simulation / Incremental Simulator ✅",
+    "currentVersion": "~12 天（2026-07-14） ✅",
+    "lastUpdated": "2026-07-27",
+    "platforms": [
+      "Roblox"
+    ]
+  },
+  "stats": {
+    "visits": "—",
+    "favorites": "—",
+    "onlineNow": "25.3K ✅",
+    "serverSize": 30,
+    "active": true
+  },
+  "seo": {
+    "siteTitle": "Anime Astral Simulator — Codes, Tier List, Calculator & Guides (2026)",
+    "siteDescription": "The best free Anime Astral Simulator companion: working codes, tier list, calculator, beginner guides and patch notes. Updated regularly from the latest Anime Astral Simulator data.",
+    "baseUrl": "https://anime-astral-simulator.kiveo.org",
+    "primaryKeywords": [
+      "Anime Astral Simulator",
+      "Anime Astral Simulator Roblox",
+      "Anime Astral Simulator codes",
+      "Anime Astral Simulator tier list"
+    ],
+    "secondaryKeywords": [
+      "Anime Astral Simulator calculator",
+      "Anime Astral Simulator wiki",
+      "Anime Astral Simulator guide",
+      "Anime Astral Simulator update"
+    ],
+    "defaultOgImage": "/og-default.svg"
+  },
+  "routes": [
+    {
+      "path": "/",
+      "title": "Anime Astral Simulator Home",
+      "priority": "1.0"
+    },
+    {
+      "path": "/codes",
+      "title": "Anime Astral Simulator Codes",
+      "priority": "0.9"
+    },
+    {
+      "path": "/tier-list",
+      "title": "Anime Astral Simulator Tier List",
+      "priority": "0.9"
+    },
+    {
+      "path": "/calculator",
+      "title": "Anime Astral Simulator Calculator",
+      "priority": "0.9"
+    },
+    {
+      "path": "/beginner-guide",
+      "title": "Anime Astral Simulator Beginner Guide",
+      "priority": "0.8"
+    },
+    {
+      "path": "/updates",
+      "title": "Anime Astral Simulator Updates",
+      "priority": "0.8"
+    },
+    {
+      "path": "/about",
+      "title": "About",
+      "priority": "0.5"
+    },
+    {
+      "path": "/terms",
+      "title": "Terms of Service",
+      "priority": "0.3"
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy Policy",
+      "priority": "0.3"
+    }
+  ],
+  "calculator": {
+    "type": "stat",
+    "dataFile": "calculator-stat.json"
+  }
+}
